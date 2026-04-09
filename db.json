@@ -1,0 +1,31 @@
+{
+  "user": [
+    {
+      "id": "963a",
+      "name": "Hong Saoleang",
+      "email": "hongsaoleang@gmail.com",
+      "password": "leang30122006"
+    },
+    {
+      "id": "b4ad",
+      "name": "king",
+      "email": "king@gmail.com",
+      "password": "king30122006"
+    }
+  ],
+  "restaurant": [
+    {
+      "name": "Leang",
+      "contact": "HAHA",
+      "address": "000777222",
+      "id": "edce"
+    },
+    {
+      "id": "baca",
+      "name": "King",
+      "contact": "012775345",
+      "address": "Cambodia, Phnom Penh"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
